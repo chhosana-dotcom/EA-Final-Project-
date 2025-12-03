@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suppliers - Online Retail Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">🏪 Retail Store</div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-section-title">Dashboard</li>
+        <li><a href="index.html">📊 Dashboard</a></li>
+        
+        <li class="sidebar-section-title">Product Catalog System (PCS)</li>
+        <li><a href="products.html">📦 Products</a></li>
+        <li><a href="add-product.html">➕ Add Product</a></li>
+        <li><a href="suppliers.html" class="active">🏭 Suppliers</a></li>
+        
+        <li class="sidebar-section-title">Order Management System (OMS)</li>
+        <li><a href="orders.html">📋 Orders</a></li>
+        <li><a href="order-details.html">📄 Order Details</a></li>
+        
+        <li class="sidebar-section-title">Payment Integration System (PIS)</li>
+        <li><a href="payment.html">💰 Payments</a></li>
+        <li><a href="reconciliation.html">🔄 Reconciliation</a></li>
+        <li><a href="receipt.html">🧾 Receipts</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-container">
+      <!-- Header -->
+      <header>
+        <div class="header-title">Suppliers</div>
+        <div class="header-user">
+          <span>👤 Admin User</span>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+          <a href="index.html">Dashboard</a>
+          <span class="breadcrumb-separator">/</span>
+          <span>Suppliers</span>
+        </div>
+
+        <!-- Page Actions -->
+        <div class="flex-between">
+          <h2 style="color: var(--primary-color); font-size: 24px;">Supplier Management</h2>
+          <div class="flex-row">
+            <button class="btn btn-success">➕ Add Supplier</button>
+            <button class="btn btn-secondary">🔄 Refresh</button>
+          </div>
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="card" style="margin-bottom: 20px;">
+          <div class="form-row">
+            <input type="text" placeholder="Search by Supplier Name..." style="width: 100%;">
+            <input type="text" placeholder="Search by Contact..." style="width: 100%;">
+          </div>
+        </div>
+
+        <!-- Suppliers Grid View -->
+        <div class="grid-2col">
+          <!-- Supplier Card 1 -->
+          <div class="card">
+            <div class="card-header" style="font-size: 16px;">Tech Imports Inc.</div>
+            <div class="card-body">
+              <table style="width: 100%; font-size: 13px; margin-bottom: 15px;">
+                <tbody>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Supplier ID:</td>
+                    <td style="padding: 8px;">SUP-001</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Address:</td>
+                    <td style="padding: 8px;">123 Tech Street, Silicon Valley, CA 94025</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Phone:</td>
+                    <td style="padding: 8px;">+1-555-0101</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Email:</td>
+                    <td style="padding: 8px;">contact@techimports.com</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Contact Person:</td>
+                    <td style="padding: 8px;">John Smith</td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px; font-weight: 600;">Status:</td>
+                    <td style="padding: 8px;"><span class="badge badge-success">Active</span></td>
+                  </tr>
+                </tbody>
+              </table>
+              <div style="background: #f8f9fa; padding: 10px; border-radius: 4px; margin-bottom: 15px; font-size: 12px;">
+                <strong>Products Supplied:</strong> Headphones, Earbuds, Audio Cables
+              </div>
+              <div class="flex-row" style="gap: 8px;">
+                <button class="btn btn-primary btn-sm" style="flex: 1;">✏️ Edit</button>
+                <button class="btn btn-danger btn-sm" style="flex: 1;">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Supplier Card 2 -->
+          <div class="card">
+            <div class="card-header" style="font-size: 16px;">Global Electronics Ltd.</div>
+            <div class="card-body">
+              <table style="width: 100%; font-size: 13px; margin-bottom: 15px;">
+                <tbody>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Supplier ID:</td>
+                    <td style="padding: 8px;">SUP-002</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Address:</td>
+                    <td style="padding: 8px;">456 Electronics Ave, Shanghai, China</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Phone:</td>
+                    <td style="padding: 8px;">+86-10-5678-0202</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Email:</td>
+                    <td style="padding: 8px;">sales@globalelec.com</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Contact Person:</td>
+                    <td style="padding: 8px;">Li Chen</td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px; font-weight: 600;">Status:</td>
+                    <td style="padding: 8px;"><span class="badge badge-success">Active</span></td>
+                  </tr>
+                </tbody>
+              </table>
+              <div style="background: #f8f9fa; padding: 10px; border-radius: 4px; margin-bottom: 15px; font-size: 12px;">
+                <strong>Products Supplied:</strong> Smartwatches, Webcams, Chargers
+              </div>
+              <div class="flex-row" style="gap: 8px;">
+                <button class="btn btn-primary btn-sm" style="flex: 1;">✏️ Edit</button>
+                <button class="btn btn-danger btn-sm" style="flex: 1;">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Supplier Card 3 -->
+          <div class="card">
+            <div class="card-header" style="font-size: 16px;">Premium Components Co.</div>
+            <div class="card-body">
+              <table style="width: 100%; font-size: 13px; margin-bottom: 15px;">
+                <tbody>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Supplier ID:</td>
+                    <td style="padding: 8px;">SUP-003</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Address:</td>
+                    <td style="padding: 8px;">789 Premium Lane, Taipei, Taiwan</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Phone:</td>
+                    <td style="padding: 8px;">+886-2-3456-0303</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Email:</td>
+                    <td style="padding: 8px;">info@premiumcomp.com</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Contact Person:</td>
+                    <td style="padding: 8px;">Wang Ming</td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px; font-weight: 600;">Status:</td>
+                    <td style="padding: 8px;"><span class="badge badge-success">Active</span></td>
+                  </tr>
+                </tbody>
+              </table>
+              <div style="background: #f8f9fa; padding: 10px; border-radius: 4px; margin-bottom: 15px; font-size: 12px;">
+                <strong>Products Supplied:</strong> USB Hubs, Adapters, Cables
+              </div>
+              <div class="flex-row" style="gap: 8px;">
+                <button class="btn btn-primary btn-sm" style="flex: 1;">✏️ Edit</button>
+                <button class="btn btn-danger btn-sm" style="flex: 1;">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Supplier Card 4 -->
+          <div class="card">
+            <div class="card-header" style="font-size: 16px;">Quality Distributors</div>
+            <div class="card-body">
+              <table style="width: 100%; font-size: 13px; margin-bottom: 15px;">
+                <tbody>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Supplier ID:</td>
+                    <td style="padding: 8px;">SUP-004</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Address:</td>
+                    <td style="padding: 8px;">321 Quality Blvd, Tokyo, Japan</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Phone:</td>
+                    <td style="padding: 8px;">+81-3-1234-0404</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Email:</td>
+                    <td style="padding: 8px;">business@qualitydist.jp</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px; font-weight: 600;">Contact Person:</td>
+                    <td style="padding: 8px;">Takeshi Yamamoto</td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 8px; font-weight: 600;">Status:</td>
+                    <td style="padding: 8px;"><span class="badge badge-warning">Inactive</span></td>
+                  </tr>
+                </tbody>
+              </table>
+              <div style="background: #f8f9fa; padding: 10px; border-radius: 4px; margin-bottom: 15px; font-size: 12px;">
+                <strong>Products Supplied:</strong> LCD Screens, Memory Cards
+              </div>
+              <div class="flex-row" style="gap: 8px;">
+                <button class="btn btn-primary btn-sm" style="flex: 1;">✏️ Edit</button>
+                <button class="btn btn-danger btn-sm" style="flex: 1;">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Suppliers Table View -->
+        <div class="card" style="margin-top: 30px;">
+          <div class="card-header">📊 Supplier List Table View</div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Supplier ID</th>
+                  <th>Supplier Name</th>
+                  <th>Address</th>
+                  <th>Contact</th>
+                  <th>Email</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>SUP-001</td>
+                  <td>Tech Imports Inc.</td>
+                  <td>123 Tech Street, Silicon Valley, CA 94025</td>
+                  <td>+1-555-0101</td>
+                  <td>contact@techimports.com</td>
+                  <td><span class="badge badge-success">Active</span></td>
+                  <td>
+                    <button class="btn btn-primary btn-sm">Edit</button>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>SUP-002</td>
+                  <td>Global Electronics Ltd.</td>
+                  <td>456 Electronics Ave, Shanghai, China</td>
+                  <td>+86-10-5678-0202</td>
+                  <td>sales@globalelec.com</td>
+                  <td><span class="badge badge-success">Active</span></td>
+                  <td>
+                    <button class="btn btn-primary btn-sm">Edit</button>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>SUP-003</td>
+                  <td>Premium Components Co.</td>
+                  <td>789 Premium Lane, Taipei, Taiwan</td>
+                  <td>+886-2-3456-0303</td>
+                  <td>info@premiumcomp.com</td>
+                  <td><span class="badge badge-success">Active</span></td>
+                  <td>
+                    <button class="btn btn-primary btn-sm">Edit</button>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

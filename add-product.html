@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Product - Online Retail Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">🏪 Retail Store</div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-section-title">Dashboard</li>
+        <li><a href="index.html">📊 Dashboard</a></li>
+        
+        <li class="sidebar-section-title">Product Catalog System (PCS)</li>
+        <li><a href="products.html">📦 Products</a></li>
+        <li><a href="add-product.html" class="active">➕ Add Product</a></li>
+        <li><a href="suppliers.html">🏭 Suppliers</a></li>
+        
+        <li class="sidebar-section-title">Order Management System (OMS)</li>
+        <li><a href="orders.html">📋 Orders</a></li>
+        <li><a href="order-details.html">📄 Order Details</a></li>
+        
+        <li class="sidebar-section-title">Payment Integration System (PIS)</li>
+        <li><a href="payment.html">💰 Payments</a></li>
+        <li><a href="reconciliation.html">🔄 Reconciliation</a></li>
+        <li><a href="receipt.html">🧾 Receipts</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-container">
+      <!-- Header -->
+      <header>
+        <div class="header-title">Add New Product</div>
+        <div class="header-user">
+          <span>👤 Admin User</span>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+          <a href="index.html">Dashboard</a>
+          <span class="breadcrumb-separator">/</span>
+          <a href="products.html">Products</a>
+          <span class="breadcrumb-separator">/</span>
+          <span>Add New Product</span>
+        </div>
+
+        <h2 style="color: var(--primary-color); font-size: 24px; margin-bottom: 20px;">Create New Product</h2>
+
+        <!-- Form Card -->
+        <div class="card">
+          <div class="card-header">📋 Product Information</div>
+          
+          <form>
+            <!-- Product Basic Information -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="product-id" class="form-label-required">Product ID</label>
+                <input type="text" id="product-id" placeholder="Auto-generated (PROD-XXXX)" disabled>
+              </div>
+              <div class="form-group">
+                <label for="supplier-id" class="form-label-required">Supplier ID</label>
+                <select id="supplier-id">
+                  <option value="">-- Select Supplier --</option>
+                  <option value="SUP-001">SUP-001: Tech Imports Inc.</option>
+                  <option value="SUP-002">SUP-002: Global Electronics Ltd.</option>
+                  <option value="SUP-003">SUP-003: Premium Components Co.</option>
+                  <option value="SUP-004">SUP-004: Quality Distributors</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Product Name & Description -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="product-name" class="form-label-required">Product Name</label>
+                <input type="text" id="product-name" placeholder="Enter product name">
+              </div>
+              <div class="form-group">
+                <label for="product-category">Category</label>
+                <select id="product-category">
+                  <option value="">-- Select Category --</option>
+                  <option value="Electronics">Electronics</option>
+                  <option value="Audio">Audio Devices</option>
+                  <option value="Accessories">Accessories</option>
+                  <option value="Wearables">Wearables</option>
+                  <option value="Peripherals">Peripherals</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Description -->
+            <div class="form-group">
+              <label for="product-description" class="form-label-required">Description</label>
+              <textarea id="product-description" placeholder="Enter detailed product description..."></textarea>
+            </div>
+
+            <!-- Pricing & Stock -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="product-price" class="form-label-required">Price ($)</label>
+                <input type="number" id="product-price" placeholder="0.00" step="0.01">
+              </div>
+              <div class="form-group">
+                <label for="product-cost" class="form-label-required">Cost Price ($)</label>
+                <input type="number" id="product-cost" placeholder="0.00" step="0.01">
+              </div>
+            </div>
+
+            <!-- Stock Information -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="stock-quantity" class="form-label-required">Stock Quantity</label>
+                <input type="number" id="stock-quantity" placeholder="0" min="0">
+              </div>
+              <div class="form-group">
+                <label for="reorder-level">Reorder Level</label>
+                <input type="number" id="reorder-level" placeholder="10" min="0">
+              </div>
+            </div>
+
+            <!-- Additional Details -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sku">SKU (Stock Keeping Unit)</label>
+                <input type="text" id="sku" placeholder="e.g., WHP-PRO-001">
+              </div>
+              <div class="form-group">
+                <label for="barcode">Barcode</label>
+                <input type="text" id="barcode" placeholder="Enter barcode">
+              </div>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="btn-group">
+              <button type="submit" class="btn btn-success btn-lg">✅ Add Product</button>
+              <button type="reset" class="btn btn-secondary btn-lg">🔄 Clear Form</button>
+              <a href="products.html" class="btn btn-secondary btn-lg">❌ Cancel</a>
+            </div>
+          </form>
+        </div>
+
+        <!-- Product Template Examples -->
+        <div class="grid-2col" style="margin-top: 30px;">
+          <div class="card">
+            <div class="card-header">📌 Form Guidelines</div>
+            <div class="card-body" style="font-size: 13px;">
+              <ul style="list-style-position: inside; line-height: 1.8;">
+                <li><strong>Product ID:</strong> Auto-generated by system</li>
+                <li><strong>Supplier ID:</strong> Must select from list</li>
+                <li><strong>Product Name:</strong> Clear, descriptive name</li>
+                <li><strong>Price:</strong> Selling price to customers</li>
+                <li><strong>Stock Qty:</strong> Current inventory count</li>
+                <li><strong>Reorder Level:</strong> Triggers alert when reached</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">✨ Quick Template</div>
+            <div class="card-body" style="font-size: 12px; background: #f8f9fa; padding: 15px; border-radius: 4px;">
+              <pre style="overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;">
+Product ID: Auto
+Name: [Product Name]
+Supplier: [Select]
+Price: $[XXX.XX]
+Stock: [XXX]
+Reorder: [XX]
+SKU: [CODE]
+              </pre>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

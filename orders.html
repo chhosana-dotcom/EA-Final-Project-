@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders - Online Retail Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">🏪 Retail Store</div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-section-title">Dashboard</li>
+        <li><a href="index.html">📊 Dashboard</a></li>
+        
+        <li class="sidebar-section-title">Product Catalog System (PCS)</li>
+        <li><a href="products.html">📦 Products</a></li>
+        <li><a href="add-product.html">➕ Add Product</a></li>
+        <li><a href="suppliers.html">🏭 Suppliers</a></li>
+        
+        <li class="sidebar-section-title">Order Management System (OMS)</li>
+        <li><a href="orders.html" class="active">📋 Orders</a></li>
+        <li><a href="order-details.html">📄 Order Details</a></li>
+        
+        <li class="sidebar-section-title">Payment Integration System (PIS)</li>
+        <li><a href="payment.html">💰 Payments</a></li>
+        <li><a href="reconciliation.html">🔄 Reconciliation</a></li>
+        <li><a href="receipt.html">🧾 Receipts</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-container">
+      <!-- Header -->
+      <header>
+        <div class="header-title">Orders</div>
+        <div class="header-user">
+          <span>👤 Admin User</span>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+          <a href="index.html">Dashboard</a>
+          <span class="breadcrumb-separator">/</span>
+          <span>Orders</span>
+        </div>
+
+        <!-- Page Actions -->
+        <div class="flex-between">
+          <h2 style="color: var(--primary-color); font-size: 24px;">Order Management</h2>
+          <div class="flex-row">
+            <button class="btn btn-success">➕ Create New Order</button>
+            <button class="btn btn-secondary">🔄 Refresh</button>
+          </div>
+        </div>
+
+        <!-- Order Statistics -->
+        <div class="grid-container">
+          <div class="stat-card stat-primary">
+            <div class="stat-label">Total Orders</div>
+            <div class="stat-value">892</div>
+          </div>
+          <div class="stat-card stat-success">
+            <div class="stat-label">Completed</div>
+            <div class="stat-value">758</div>
+          </div>
+          <div class="stat-card stat-warning">
+            <div class="stat-label">Pending</div>
+            <div class="stat-value">34</div>
+          </div>
+          <div class="stat-card stat-danger">
+            <div class="stat-label">Cancelled</div>
+            <div class="stat-value">100</div>
+          </div>
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="card" style="margin-bottom: 20px;">
+          <div class="form-row">
+            <input type="text" placeholder="Search by Order ID or Customer ID...">
+            <select>
+              <option>All Statuses</option>
+              <option>Pending</option>
+              <option>Processing</option>
+              <option>Shipped</option>
+              <option>Delivered</option>
+              <option>Cancelled</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <input type="date" placeholder="From Date">
+            <input type="date" placeholder="To Date">
+          </div>
+        </div>
+
+        <!-- Orders Table -->
+        <div class="card">
+          <div class="card-header">📋 Order List</div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer ID</th>
+                  <th>Order Date</th>
+                  <th>Total Amount</th>
+                  <th>Items Count</th>
+                  <th>Status</th>
+                  <th>Stock Check</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>ORD-2025-001234</strong></td>
+                  <td>CUST-001</td>
+                  <td>Nov 21, 2025</td>
+                  <td>$189.98</td>
+                  <td>2</td>
+                  <td><span class="badge badge-success">Completed</span></td>
+                  <td><span class="status-indicator"><span class="status-dot completed"></span>Verified</span></td>
+                  <td>
+                    <a href="order-details.html" class="btn btn-primary btn-sm">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>ORD-2025-001233</strong></td>
+                  <td>CUST-005</td>
+                  <td>Nov 20, 2025</td>
+                  <td>$299.99</td>
+                  <td>1</td>
+                  <td><span class="badge badge-warning">Processing</span></td>
+                  <td><span class="status-indicator"><span class="status-dot completed"></span>Verified</span></td>
+                  <td>
+                    <a href="order-details.html" class="btn btn-primary btn-sm">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>ORD-2025-001232</strong></td>
+                  <td>CUST-012</td>
+                  <td>Nov 20, 2025</td>
+                  <td>$79.99</td>
+                  <td>1</td>
+                  <td><span class="badge badge-info">Shipped</span></td>
+                  <td><span class="status-indicator"><span class="status-dot completed"></span>Verified</span></td>
+                  <td>
+                    <a href="order-details.html" class="btn btn-primary btn-sm">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>ORD-2025-001231</strong></td>
+                  <td>CUST-008</td>
+                  <td>Nov 19, 2025</td>
+                  <td>$549.97</td>
+                  <td>3</td>
+                  <td><span class="badge badge-primary">Pending</span></td>
+                  <td><span class="status-indicator"><span class="status-dot pending"></span>Checking</span></td>
+                  <td>
+                    <a href="order-details.html" class="btn btn-primary btn-sm">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>ORD-2025-001230</strong></td>
+                  <td>CUST-015</td>
+                  <td>Nov 19, 2025</td>
+                  <td>$149.99</td>
+                  <td>1</td>
+                  <td><span class="badge badge-danger">Cancelled</span></td>
+                  <td><span class="status-indicator"><span class="status-dot failed"></span>Failed</span></td>
+                  <td>
+                    <a href="order-details.html" class="btn btn-primary btn-sm">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>ORD-2025-001229</strong></td>
+                  <td>CUST-022</td>
+                  <td>Nov 18, 2025</td>
+                  <td>$259.98</td>
+                  <td>2</td>
+                  <td><span class="badge badge-success">Delivered</span></td>
+                  <td><span class="status-indicator"><span class="status-dot completed"></span>Verified</span></td>
+                  <td>
+                    <a href="order-details.html" class="btn btn-primary btn-sm">View</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pagination">
+            <span class="active">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">Next</a>
+          </div>
+        </div>
+
+        <!-- Order Placement Form -->
+        <div class="card" style="margin-top: 30px;">
+          <div class="card-header">➕ Quick Order Placement</div>
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="customer-id" class="form-label-required">Customer ID</label>
+                <select id="customer-id">
+                  <option>-- Select Customer --</option>
+                  <option>CUST-001 - John Doe</option>
+                  <option>CUST-005 - Jane Smith</option>
+                  <option>CUST-008 - Robert Wilson</option>
+                  <option>CUST-012 - Mary Johnson</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="order-date" class="form-label-required">Order Date</label>
+                <input type="date" id="order-date">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="order-status" class="form-label-required">Order Status</label>
+                <select id="order-status">
+                  <option value="Pending">Pending</option>
+                  <option value="Processing">Processing</option>
+                  <option value="Shipped">Shipped</option>
+                  <option value="Delivered">Delivered</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="shipping-address">Shipping Address</label>
+                <input type="text" id="shipping-address" placeholder="Enter shipping address">
+              </div>
+            </div>
+            <div class="btn-group">
+              <button type="submit" class="btn btn-success">✅ Create Order</button>
+              <button type="reset" class="btn btn-secondary">🔄 Clear</button>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

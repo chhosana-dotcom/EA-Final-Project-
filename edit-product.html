@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Product - Online Retail Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">🏪 Retail Store</div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-section-title">Dashboard</li>
+        <li><a href="index.html">📊 Dashboard</a></li>
+        
+        <li class="sidebar-section-title">Product Catalog System (PCS)</li>
+        <li><a href="products.html">📦 Products</a></li>
+        <li><a href="add-product.html">➕ Add Product</a></li>
+        <li><a href="suppliers.html">🏭 Suppliers</a></li>
+        
+        <li class="sidebar-section-title">Order Management System (OMS)</li>
+        <li><a href="orders.html">📋 Orders</a></li>
+        <li><a href="order-details.html">📄 Order Details</a></li>
+        
+        <li class="sidebar-section-title">Payment Integration System (PIS)</li>
+        <li><a href="payment.html">💰 Payments</a></li>
+        <li><a href="reconciliation.html">🔄 Reconciliation</a></li>
+        <li><a href="receipt.html">🧾 Receipts</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-container">
+      <!-- Header -->
+      <header>
+        <div class="header-title">Edit Product</div>
+        <div class="header-user">
+          <span>👤 Admin User</span>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+          <a href="index.html">Dashboard</a>
+          <span class="breadcrumb-separator">/</span>
+          <a href="products.html">Products</a>
+          <span class="breadcrumb-separator">/</span>
+          <span>Edit Product</span>
+        </div>
+
+        <h2 style="color: var(--primary-color); font-size: 24px; margin-bottom: 20px;">Edit Product Details</h2>
+
+        <!-- Alert -->
+        <div class="alert alert-info">
+          ℹ️ <strong>Editing:</strong> Product ID: PROD-0001 | Last Updated: Nov 20, 2025 - 03:45 PM
+        </div>
+
+        <div class="grid-2col">
+          <!-- Edit Form -->
+          <div style="grid-column: 1 / -1;">
+            <div class="card">
+              <div class="card-header">✏️ Product Information</div>
+              
+              <form>
+                <!-- Product Basic Information -->
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="product-id" class="form-label-required">Product ID</label>
+                    <input type="text" id="product-id" value="PROD-0001" disabled>
+                  </div>
+                  <div class="form-group">
+                    <label for="supplier-id" class="form-label-required">Supplier ID</label>
+                    <select id="supplier-id">
+                      <option value="SUP-001" selected>SUP-001: Tech Imports Inc.</option>
+                      <option value="SUP-002">SUP-002: Global Electronics Ltd.</option>
+                      <option value="SUP-003">SUP-003: Premium Components Co.</option>
+                      <option value="SUP-004">SUP-004: Quality Distributors</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Product Name & Description -->
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="product-name" class="form-label-required">Product Name</label>
+                    <input type="text" id="product-name" value="Wireless Headphones Pro">
+                  </div>
+                  <div class="form-group">
+                    <label for="product-category">Category</label>
+                    <select id="product-category">
+                      <option value="Audio" selected>Audio Devices</option>
+                      <option value="Electronics">Electronics</option>
+                      <option value="Accessories">Accessories</option>
+                      <option value="Wearables">Wearables</option>
+                      <option value="Peripherals">Peripherals</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Description -->
+                <div class="form-group">
+                  <label for="product-description" class="form-label-required">Description</label>
+                  <textarea id="product-description">High-quality wireless headphones with noise cancellation and 30-hour battery life. Features Bluetooth 5.0 connectivity and premium sound quality.</textarea>
+                </div>
+
+                <!-- Pricing & Stock -->
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="product-price" class="form-label-required">Price ($)</label>
+                    <input type="number" id="product-price" value="79.99" step="0.01">
+                  </div>
+                  <div class="form-group">
+                    <label for="product-cost" class="form-label-required">Cost Price ($)</label>
+                    <input type="number" id="product-cost" value="45.00" step="0.01">
+                  </div>
+                </div>
+
+                <!-- Stock Information -->
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="stock-quantity" class="form-label-required">Stock Quantity</label>
+                    <input type="number" id="stock-quantity" value="45" min="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="reorder-level">Reorder Level</label>
+                    <input type="number" id="reorder-level" value="10" min="0">
+                  </div>
+                </div>
+
+                <!-- Additional Details -->
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="sku">SKU (Stock Keeping Unit)</label>
+                    <input type="text" id="sku" value="WHP-PRO-001">
+                  </div>
+                  <div class="form-group">
+                    <label for="barcode">Barcode</label>
+                    <input type="text" id="barcode" value="8719354923571">
+                  </div>
+                </div>
+
+                <!-- Form Actions -->
+                <div class="btn-group">
+                  <button type="submit" class="btn btn-success btn-lg">✅ Save Changes</button>
+                  <button type="reset" class="btn btn-secondary btn-lg">🔄 Reset</button>
+                  <a href="products.html" class="btn btn-secondary btn-lg">❌ Cancel</a>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Audit Trail -->
+          <div class="card" style="margin-top: 20px;">
+            <div class="card-header">📝 Audit Trail</div>
+            <div class="card-body">
+              <table style="width: 100%; font-size: 12px;">
+                <thead>
+                  <tr style="border-bottom: 2px solid #dee2e6;">
+                    <th style="text-align: left; padding: 8px;">Date/Time</th>
+                    <th style="text-align: left; padding: 8px;">Action</th>
+                    <th style="text-align: left; padding: 8px;">User</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px;">Nov 20, 2025 - 03:45 PM</td>
+                    <td style="padding: 8px;">Price Updated</td>
+                    <td style="padding: 8px;">admin@store.com</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px;">Nov 18, 2025 - 10:20 AM</td>
+                    <td style="padding: 8px;">Stock Adjusted</td>
+                    <td style="padding: 8px;">warehouse@store.com</td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px;">Nov 15, 2025 - 02:15 PM</td>
+                    <td style="padding: 8px;">Product Created</td>
+                    <td style="padding: 8px;">admin@store.com</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Price History -->
+          <div class="card" style="margin-top: 20px;">
+            <div class="card-header">💹 Price History</div>
+            <div class="card-body">
+              <table style="width: 100%; font-size: 12px;">
+                <thead>
+                  <tr style="border-bottom: 2px solid #dee2e6;">
+                    <th style="text-align: left; padding: 8px;">Date</th>
+                    <th style="text-align: left; padding: 8px;">Old Price</th>
+                    <th style="text-align: left; padding: 8px;">New Price</th>
+                    <th style="text-align: left; padding: 8px;">Change %</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px;">Nov 20, 2025</td>
+                    <td style="padding: 8px;">$79.99</td>
+                    <td style="padding: 8px;">$79.99</td>
+                    <td style="padding: 8px;"><span class="badge badge-secondary">0%</span></td>
+                  </tr>
+                  <tr style="border-bottom: 1px solid #dee2e6;">
+                    <td style="padding: 8px;">Nov 10, 2025</td>
+                    <td style="padding: 8px;">$89.99</td>
+                    <td style="padding: 8px;">$79.99</td>
+                    <td style="padding: 8px;"><span class="badge badge-success">-11.1%</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Update Price Section -->
+        <div class="card" style="margin-top: 30px;">
+          <div class="card-header">💰 Quick Price Update</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="new-price">New Price ($)</label>
+              <input type="number" id="new-price" placeholder="Enter new price" step="0.01">
+            </div>
+            <div class="form-group">
+              <label for="price-reason">Reason for Change</label>
+              <select id="price-reason">
+                <option>-- Select Reason --</option>
+                <option>Promotional Discount</option>
+                <option>Market Competition</option>
+                <option>Cost Adjustment</option>
+                <option>Clearance Sale</option>
+                <option>Seasonal Update</option>
+              </select>
+            </div>
+            <div style="display: flex; align-items: flex-end;">
+              <button class="btn btn-warning" style="width: 100%;">📊 Update Price</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

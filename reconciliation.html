@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reconciliation - Online Retail Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">🏪 Retail Store</div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-section-title">Dashboard</li>
+        <li><a href="index.html">📊 Dashboard</a></li>
+        
+        <li class="sidebar-section-title">Product Catalog System (PCS)</li>
+        <li><a href="products.html">📦 Products</a></li>
+        <li><a href="add-product.html">➕ Add Product</a></li>
+        <li><a href="suppliers.html">🏭 Suppliers</a></li>
+        
+        <li class="sidebar-section-title">Order Management System (OMS)</li>
+        <li><a href="orders.html">📋 Orders</a></li>
+        <li><a href="order-details.html">📄 Order Details</a></li>
+        
+        <li class="sidebar-section-title">Payment Integration System (PIS)</li>
+        <li><a href="payment.html">💰 Payments</a></li>
+        <li><a href="reconciliation.html" class="active">🔄 Reconciliation</a></li>
+        <li><a href="receipt.html">🧾 Receipts</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-container">
+      <!-- Header -->
+      <header>
+        <div class="header-title">Reconciliation</div>
+        <div class="header-user">
+          <span>👤 Admin User</span>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+          <a href="index.html">Dashboard</a>
+          <span class="breadcrumb-separator">/</span>
+          <span>Reconciliation</span>
+        </div>
+
+        <!-- Page Actions -->
+        <div class="flex-between">
+          <h2 style="color: var(--primary-color); font-size: 24px;">Payment Reconciliation</h2>
+          <div class="flex-row">
+            <button class="btn btn-success">🔄 Run Reconciliation</button>
+            <button class="btn btn-secondary">🔄 Refresh</button>
+          </div>
+        </div>
+
+        <!-- Reconciliation Summary -->
+        <div class="grid-container">
+          <div class="stat-card stat-success">
+            <div class="stat-label">Matched Payments</div>
+            <div class="stat-value">850</div>
+          </div>
+          <div class="stat-card stat-danger">
+            <div class="stat-label">Mismatches Found</div>
+            <div class="stat-value">3</div>
+          </div>
+          <div class="stat-card stat-warning">
+            <div class="stat-label">Pending Review</div>
+            <div class="stat-value">32</div>
+          </div>
+          <div class="stat-card stat-primary">
+            <div class="stat-label">Last Reconciliation</div>
+            <div class="stat-value">Today</div>
+          </div>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="card" style="margin-bottom: 20px;">
+          <div class="form-row">
+            <input type="date" placeholder="From Date">
+            <input type="date" placeholder="To Date">
+            <select>
+              <option>All Status</option>
+              <option>Matched</option>
+              <option>Mismatched</option>
+              <option>Pending</option>
+            </select>
+          </div>
+          <div class="btn-group">
+            <button class="btn btn-primary">🔍 Search</button>
+            <button class="btn btn-secondary">📊 Export Report</button>
+          </div>
+        </div>
+
+        <!-- Matched Payments -->
+        <div class="card" style="margin-bottom: 20px;">
+          <div class="card-header">✅ Matched Payments</div>
+          <div style="background: #d4edda; padding: 15px; border-radius: 4px; margin-bottom: 15px; border-left: 4px solid var(--success-color);">
+            <strong>Status:</strong> 850 payments successfully matched between order system and payment records
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Expected Amount</th>
+                  <th>Received Amount</th>
+                  <th>Difference</th>
+                  <th>Match Status</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ORD-2025-001234</td>
+                  <td>$189.98</td>
+                  <td>$189.98</td>
+                  <td><span class="badge badge-success">$0.00 ✓</span></td>
+                  <td><span class="badge badge-success">Matched</span></td>
+                  <td>Nov 21, 2025</td>
+                </tr>
+                <tr>
+                  <td>ORD-2025-001233</td>
+                  <td>$299.99</td>
+                  <td>$299.99</td>
+                  <td><span class="badge badge-success">$0.00 ✓</span></td>
+                  <td><span class="badge badge-success">Matched</span></td>
+                  <td>Nov 20, 2025</td>
+                </tr>
+                <tr>
+                  <td>ORD-2025-001229</td>
+                  <td>$259.98</td>
+                  <td>$259.98</td>
+                  <td><span class="badge badge-success">$0.00 ✓</span></td>
+                  <td><span class="badge badge-success">Matched</span></td>
+                  <td>Nov 18, 2025</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Mismatched Payments -->
+        <div class="card" style="margin-bottom: 20px;">
+          <div class="card-header">⚠️ Mismatched Payments - Require Investigation</div>
+          <div style="background: #fff3cd; padding: 15px; border-radius: 4px; margin-bottom: 15px; border-left: 4px solid var(--warning-color);">
+            <strong>Alert:</strong> 3 payment mismatches detected. Please review and reconcile manually.
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Expected Amount</th>
+                  <th>Received Amount</th>
+                  <th>Difference</th>
+                  <th>Issue Type</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="background: #fffbf0;">
+                  <td>ORD-2025-001232</td>
+                  <td>$79.99</td>
+                  <td>$75.00</td>
+                  <td><span class="badge badge-danger">-$4.99</span></td>
+                  <td><span class="badge badge-warning">Amount Mismatch</span></td>
+                  <td>
+                    <button class="btn btn-warning btn-sm">🔍 Investigate</button>
+                  </td>
+                </tr>
+                <tr style="background: #fffbf0;">
+                  <td>ORD-2025-001225</td>
+                  <td>$129.99</td>
+                  <td>$129.99</td>
+                  <td><span class="badge badge-info">$0.00</span></td>
+                  <td><span class="badge badge-warning">Late Payment</span></td>
+                  <td>
+                    <button class="btn btn-warning btn-sm">🔍 Investigate</button>
+                  </td>
+                </tr>
+                <tr style="background: #fffbf0;">
+                  <td>ORD-2025-001218</td>
+                  <td>$249.99</td>
+                  <td>$0.00</td>
+                  <td><span class="badge badge-danger">-$249.99</span></td>
+                  <td><span class="badge badge-danger">Missing Payment</span></td>
+                  <td>
+                    <button class="btn btn-danger btn-sm">⚠️ Critical</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Bank Deposit Validation -->
+        <div class="card" style="margin-bottom: 20px;">
+          <div class="card-header">🏦 Bank Deposit Validation</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bank-date" class="form-label-required">Bank Deposit Date</label>
+              <input type="date" id="bank-date">
+            </div>
+            <div class="form-group">
+              <label for="bank-amount" class="form-label-required">Deposited Amount ($)</label>
+              <input type="number" id="bank-amount" placeholder="0.00" step="0.01">
+            </div>
+            <div class="form-group">
+              <label for="bank-ref">Bank Reference #</label>
+              <input type="text" id="bank-ref" placeholder="e.g., BANK-2025-REF123">
+            </div>
+          </div>
+          <div class="btn-group">
+            <button class="btn btn-success">✅ Validate Deposit</button>
+            <button class="btn btn-secondary">🔄 Clear</button>
+          </div>
+        </div>
+
+        <!-- Supplier Payment Processing -->
+        <div class="card">
+          <div class="card-header">🏭 Supplier Payment Processing</div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Supplier ID</th>
+                  <th>Supplier Name</th>
+                  <th>Outstanding Balance</th>
+                  <th>Due Date</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>SUP-001</td>
+                  <td>Tech Imports Inc.</td>
+                  <td>$5,234.50</td>
+                  <td>Nov 25, 2025</td>
+                  <td><span class="badge badge-warning">Pending</span></td>
+                  <td>
+                    <button class="btn btn-success btn-sm">💳 Pay Now</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>SUP-002</td>
+                  <td>Global Electronics Ltd.</td>
+                  <td>$8,900.00</td>
+                  <td>Nov 23, 2025</td>
+                  <td><span class="badge badge-danger">Overdue</span></td>
+                  <td>
+                    <button class="btn btn-danger btn-sm">💳 Pay Urgent</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>SUP-003</td>
+                  <td>Premium Components Co.</td>
+                  <td>$0.00</td>
+                  <td>--</td>
+                  <td><span class="badge badge-success">Paid</span></td>
+                  <td>--</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Reconciliation Report -->
+        <div class="card" style="margin-top: 30px;">
+          <div class="card-header">📄 Reconciliation Report Summary</div>
+          <div class="card-body" style="font-size: 13px;">
+            <table style="width: 100%;">
+              <tbody>
+                <tr style="border-bottom: 1px solid #dee2e6;">
+                  <td style="padding: 10px; font-weight: 600;">Reconciliation Period:</td>
+                  <td style="padding: 10px;">Nov 1 - Nov 21, 2025</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #dee2e6;">
+                  <td style="padding: 10px; font-weight: 600;">Total Orders:</td>
+                  <td style="padding: 10px;">892</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #dee2e6;">
+                  <td style="padding: 10px; font-weight: 600;">Total Expected Revenue:</td>
+                  <td style="padding: 10px;">$169,044.40</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #dee2e6;">
+                  <td style="padding: 10px; font-weight: 600;">Total Received:</td>
+                  <td style="padding: 10px;">$168,814.41</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #dee2e6;">
+                  <td style="padding: 10px; font-weight: 600;">Total Variance:</td>
+                  <td style="padding: 10px;"><span class="badge badge-warning">-$229.99</span></td>
+                </tr>
+                <tr style="border-bottom: 1px solid #dee2e6;">
+                  <td style="padding: 10px; font-weight: 600;">Matched Payments:</td>
+                  <td style="padding: 10px;">850 (95.3%)</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #dee2e6;">
+                  <td style="padding: 10px; font-weight: 600;">Mismatches:</td>
+                  <td style="padding: 10px;"><span class="badge badge-danger">3 (0.3%)</span></td>
+                </tr>
+                <tr style="background: #f0f0f0; font-weight: bold;">
+                  <td style="padding: 10px;">Reconciliation Status:</td>
+                  <td style="padding: 10px;"><span class="badge badge-success">Passed - Minor Issues</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="btn-group" style="margin-top: 30px;">
+          <button class="btn btn-success">📊 Generate Full Report</button>
+          <button class="btn btn-info">💾 Export to CSV</button>
+          <button class="btn btn-warning">📧 Send to Finance</button>
+          <a href="index.html" class="btn btn-secondary">⬅️ Back</a>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

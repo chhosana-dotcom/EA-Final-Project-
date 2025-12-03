@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payments - Online Retail Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">🏪 Retail Store</div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-section-title">Dashboard</li>
+        <li><a href="index.html">📊 Dashboard</a></li>
+        
+        <li class="sidebar-section-title">Product Catalog System (PCS)</li>
+        <li><a href="products.html">📦 Products</a></li>
+        <li><a href="add-product.html">➕ Add Product</a></li>
+        <li><a href="suppliers.html">🏭 Suppliers</a></li>
+        
+        <li class="sidebar-section-title">Order Management System (OMS)</li>
+        <li><a href="orders.html">📋 Orders</a></li>
+        <li><a href="order-details.html">📄 Order Details</a></li>
+        
+        <li class="sidebar-section-title">Payment Integration System (PIS)</li>
+        <li><a href="payment.html" class="active">💰 Payments</a></li>
+        <li><a href="reconciliation.html">🔄 Reconciliation</a></li>
+        <li><a href="receipt.html">🧾 Receipts</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-container">
+      <!-- Header -->
+      <header>
+        <div class="header-title">Payments</div>
+        <div class="header-user">
+          <span>👤 Admin User</span>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+          <a href="index.html">Dashboard</a>
+          <span class="breadcrumb-separator">/</span>
+          <span>Payments</span>
+        </div>
+
+        <!-- Page Actions -->
+        <div class="flex-between">
+          <h2 style="color: var(--primary-color); font-size: 24px;">Payment Management</h2>
+          <div class="flex-row">
+            <button class="btn btn-success">➕ Record Payment</button>
+            <button class="btn btn-secondary">🔄 Refresh</button>
+          </div>
+        </div>
+
+        <!-- Payment Statistics -->
+        <div class="grid-container">
+          <div class="stat-card stat-primary">
+            <div class="stat-label">Total Payments</div>
+            <div class="stat-value">892</div>
+          </div>
+          <div class="stat-card stat-success">
+            <div class="stat-label">Completed</div>
+            <div class="stat-value">850</div>
+          </div>
+          <div class="stat-card stat-warning">
+            <div class="stat-label">Pending</div>
+            <div class="stat-value">32</div>
+          </div>
+          <div class="stat-card stat-danger">
+            <div class="stat-label">Failed</div>
+            <div class="stat-value">10</div>
+          </div>
+        </div>
+
+        <!-- Revenue Stats -->
+        <div class="grid-2col">
+          <div class="stat-card stat-success">
+            <div class="stat-label">Total Revenue (This Month)</div>
+            <div class="stat-value">$45,230</div>
+          </div>
+          <div class="stat-card stat-primary">
+            <div class="stat-label">Average Order Value</div>
+            <div class="stat-value">$189.45</div>
+          </div>
+        </div>
+
+        <!-- Payment Recording Form -->
+        <div class="card" style="margin-top: 20px;">
+          <div class="card-header">💳 Payment Recording Form</div>
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="order-id" class="form-label-required">Order ID</label>
+                <select id="order-id">
+                  <option>-- Select Order --</option>
+                  <option>ORD-2025-001234</option>
+                  <option>ORD-2025-001233</option>
+                  <option>ORD-2025-001232</option>
+                  <option>ORD-2025-001231</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="payment-date" class="form-label-required">Payment Date</label>
+                <input type="date" id="payment-date">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="amount" class="form-label-required">Amount ($)</label>
+                <input type="number" id="amount" placeholder="0.00" step="0.01">
+              </div>
+              <div class="form-group">
+                <label for="payment-method" class="form-label-required">Payment Method</label>
+                <select id="payment-method">
+                  <option>-- Select Method --</option>
+                  <option>Credit Card</option>
+                  <option>Debit Card</option>
+                  <option>Bank Transfer</option>
+                  <option>E-Wallet</option>
+                  <option>Check</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="receipt-number" class="form-label-required">Receipt Number</label>
+                <input type="text" id="receipt-number" placeholder="e.g., REC-2025-001">
+              </div>
+              <div class="form-group">
+                <label for="payment-status" class="form-label-required">Payment Status</label>
+                <select id="payment-status">
+                  <option>Pending</option>
+                  <option selected>Completed</option>
+                  <option>Failed</option>
+                  <option>Refunded</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="payment-notes">Notes</label>
+              <textarea id="payment-notes" placeholder="Additional payment details or notes..."></textarea>
+            </div>
+
+            <div class="btn-group">
+              <button type="submit" class="btn btn-success btn-lg">✅ Record Payment</button>
+              <button type="reset" class="btn btn-secondary btn-lg">🔄 Clear</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Payments History Table -->
+        <div class="card" style="margin-top: 30px;">
+          <div class="card-header">📊 Payment History</div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Payment Date</th>
+                  <th>Amount</th>
+                  <th>Payment Method</th>
+                  <th>Receipt #</th>
+                  <th>Status</th>
+                  <th>Mismatch</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>ORD-2025-001234</td>
+                  <td>Nov 21, 2025</td>
+                  <td>$189.98</td>
+                  <td>Credit Card</td>
+                  <td>REC-2025-001</td>
+                  <td><span class="badge badge-success">Completed</span></td>
+                  <td><span class="badge badge-success">Matched ✓</span></td>
+                  <td>
+                    <a href="receipt.html" class="btn btn-info btn-sm">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td>ORD-2025-001233</td>
+                  <td>Nov 20, 2025</td>
+                  <td>$299.99</td>
+                  <td>Bank Transfer</td>
+                  <td>REC-2025-002</td>
+                  <td><span class="badge badge-success">Completed</span></td>
+                  <td><span class="badge badge-success">Matched ✓</span></td>
+                  <td>
+                    <a href="receipt.html" class="btn btn-info btn-sm">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td>ORD-2025-001232</td>
+                  <td>Nov 20, 2025</td>
+                  <td>$79.99</td>
+                  <td>Debit Card</td>
+                  <td>REC-2025-003</td>
+                  <td><span class="badge badge-success">Completed</span></td>
+                  <td><span class="badge badge-danger">Mismatch ⚠️</span></td>
+                  <td>
+                    <a href="receipt.html" class="btn btn-info btn-sm">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td>ORD-2025-001231</td>
+                  <td>Nov 19, 2025</td>
+                  <td>$549.97</td>
+                  <td>E-Wallet</td>
+                  <td>REC-2025-004</td>
+                  <td><span class="badge badge-warning">Pending</span></td>
+                  <td><span class="badge badge-warning">Pending</span></td>
+                  <td>
+                    <a href="receipt.html" class="btn btn-info btn-sm">View</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td>ORD-2025-001230</td>
+                  <td>Nov 19, 2025</td>
+                  <td>$149.99</td>
+                  <td>Credit Card</td>
+                  <td>REC-2025-005</td>
+                  <td><span class="badge badge-danger">Failed</span></td>
+                  <td><span class="badge badge-danger">Failed</span></td>
+                  <td>
+                    <a href="receipt.html" class="btn btn-info btn-sm">View</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pagination">
+            <span class="active">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">Next</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

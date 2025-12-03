@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Online Retail Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">🏪 Retail Store</div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-section-title">Dashboard</li>
+        <li><a href="index.html">📊 Dashboard</a></li>
+        
+        <li class="sidebar-section-title">Product Catalog System (PCS)</li>
+        <li><a href="products.html" class="active">📦 Products</a></li>
+        <li><a href="add-product.html">➕ Add Product</a></li>
+        <li><a href="suppliers.html">🏭 Suppliers</a></li>
+        
+        <li class="sidebar-section-title">Order Management System (OMS)</li>
+        <li><a href="orders.html">📋 Orders</a></li>
+        <li><a href="order-details.html">📄 Order Details</a></li>
+        
+        <li class="sidebar-section-title">Payment Integration System (PIS)</li>
+        <li><a href="payment.html">💰 Payments</a></li>
+        <li><a href="reconciliation.html">🔄 Reconciliation</a></li>
+        <li><a href="receipt.html">🧾 Receipts</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-container">
+      <!-- Header -->
+      <header>
+        <div class="header-title">Products</div>
+        <div class="header-user">
+          <span>👤 Admin User</span>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+          <a href="index.html">Dashboard</a>
+          <span class="breadcrumb-separator">/</span>
+          <span>Products</span>
+        </div>
+
+        <!-- Page Actions -->
+        <div class="flex-between">
+          <h2 style="color: var(--primary-color); font-size: 24px;">Product Catalog</h2>
+          <div class="flex-row">
+            <a href="add-product.html" class="btn btn-success">➕ Add New Product</a>
+            <a href="products.html" class="btn btn-secondary">🔄 Refresh</a>
+          </div>
+        </div>
+
+        <!-- Filters and Search -->
+        <div class="card" style="margin-bottom: 20px;">
+          <div class="form-row">
+            <input type="text" placeholder="Search by Product Name..." style="width: 100%;">
+            <select>
+              <option>All Suppliers</option>
+              <option>Supplier A</option>
+              <option>Supplier B</option>
+              <option>Supplier C</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Products Grid View -->
+        <div class="grid-container">
+          <!-- Product Card 1 -->
+          <div class="product-card">
+            <div class="product-image-placeholder">📱</div>
+            <div class="product-info">
+              <div class="product-name">Wireless Headphones Pro</div>
+              <div class="product-description">High-quality wireless headphones with noise cancellation and 30-hour battery life.</div>
+              <div class="product-price">$79.99</div>
+              <div class="product-stock">
+                <strong>Stock:</strong> 45 units | <span class="badge badge-success">In Stock</span>
+              </div>
+              <div style="font-size: 12px; color: #666; margin-bottom: 12px;">
+                <strong>Supplier ID:</strong> SUP-001 | <strong>Product ID:</strong> PROD-0001
+              </div>
+              <div class="product-actions">
+                <a href="edit-product.html" class="btn btn-primary btn-sm">✏️ Edit</a>
+                <button class="btn btn-danger btn-sm">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="product-card">
+            <div class="product-image-placeholder">⌚</div>
+            <div class="product-info">
+              <div class="product-name">Smart Watch Elite</div>
+              <div class="product-description">Advanced smartwatch with fitness tracking, heart rate monitor, and 7-day battery.</div>
+              <div class="product-price">$199.99</div>
+              <div class="product-stock">
+                <strong>Stock:</strong> 23 units | <span class="badge badge-success">In Stock</span>
+              </div>
+              <div style="font-size: 12px; color: #666; margin-bottom: 12px;">
+                <strong>Supplier ID:</strong> SUP-002 | <strong>Product ID:</strong> PROD-0002
+              </div>
+              <div class="product-actions">
+                <a href="edit-product.html" class="btn btn-primary btn-sm">✏️ Edit</a>
+                <button class="btn btn-danger btn-sm">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="product-card">
+            <div class="product-image-placeholder">💻</div>
+            <div class="product-info">
+              <div class="product-name">USB-C Hub Adapter</div>
+              <div class="product-description">Multi-port USB-C hub with HDMI, USB 3.0, and SD card reader connectivity.</div>
+              <div class="product-price">$34.99</div>
+              <div class="product-stock">
+                <strong>Stock:</strong> 8 units | <span class="badge badge-warning">Low Stock</span>
+              </div>
+              <div style="font-size: 12px; color: #666; margin-bottom: 12px;">
+                <strong>Supplier ID:</strong> SUP-003 | <strong>Product ID:</strong> PROD-0003
+              </div>
+              <div class="product-actions">
+                <a href="edit-product.html" class="btn btn-primary btn-sm">✏️ Edit</a>
+                <button class="btn btn-danger btn-sm">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="product-card">
+            <div class="product-image-placeholder">🎧</div>
+            <div class="product-info">
+              <div class="product-name">Studio Monitor Earbuds</div>
+              <div class="product-description">Professional-grade earbuds with studio-quality sound and active noise cancellation.</div>
+              <div class="product-price">$149.99</div>
+              <div class="product-stock">
+                <strong>Stock:</strong> 0 units | <span class="badge badge-danger">Out of Stock</span>
+              </div>
+              <div style="font-size: 12px; color: #666; margin-bottom: 12px;">
+                <strong>Supplier ID:</strong> SUP-001 | <strong>Product ID:</strong> PROD-0004
+              </div>
+              <div class="product-actions">
+                <a href="edit-product.html" class="btn btn-primary btn-sm">✏️ Edit</a>
+                <button class="btn btn-danger btn-sm">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 5 -->
+          <div class="product-card">
+            <div class="product-image-placeholder">📷</div>
+            <div class="product-info">
+              <div class="product-name">4K Webcam Ultra</div>
+              <div class="product-description">Professional 4K webcam with auto-focus, wide-angle lens, and stereo microphone.</div>
+              <div class="product-price">$89.99</div>
+              <div class="product-stock">
+                <strong>Stock:</strong> 34 units | <span class="badge badge-success">In Stock</span>
+              </div>
+              <div style="font-size: 12px; color: #666; margin-bottom: 12px;">
+                <strong>Supplier ID:</strong> SUP-002 | <strong>Product ID:</strong> PROD-0005
+              </div>
+              <div class="product-actions">
+                <a href="edit-product.html" class="btn btn-primary btn-sm">✏️ Edit</a>
+                <button class="btn btn-danger btn-sm">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 6 -->
+          <div class="product-card">
+            <div class="product-image-placeholder">⚡</div>
+            <div class="product-info">
+              <div class="product-name">Fast Charger 120W</div>
+              <div class="product-description">Ultra-fast charging adapter with multiple device support and temperature control.</div>
+              <div class="product-price">$59.99</div>
+              <div class="product-stock">
+                <strong>Stock:</strong> 67 units | <span class="badge badge-success">In Stock</span>
+              </div>
+              <div style="font-size: 12px; color: #666; margin-bottom: 12px;">
+                <strong>Supplier ID:</strong> SUP-003 | <strong>Product ID:</strong> PROD-0006
+              </div>
+              <div class="product-actions">
+                <a href="edit-product.html" class="btn btn-primary btn-sm">✏️ Edit</a>
+                <button class="btn btn-danger btn-sm">🗑️ Delete</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Table View -->
+        <div class="card" style="margin-top: 30px;">
+          <div class="card-header">📊 Product List Table View</div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Product ID</th>
+                  <th>Product Name</th>
+                  <th>Description</th>
+                  <th>Price</th>
+                  <th>Stock Qty</th>
+                  <th>Supplier ID</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>PROD-0001</td>
+                  <td>Wireless Headphones Pro</td>
+                  <td>High-quality wireless headphones</td>
+                  <td>$79.99</td>
+                  <td>45</td>
+                  <td>SUP-001</td>
+                  <td><span class="badge badge-success">In Stock</span></td>
+                  <td>
+                    <a href="edit-product.html" class="btn btn-primary btn-sm">Edit</a>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>PROD-0002</td>
+                  <td>Smart Watch Elite</td>
+                  <td>Advanced smartwatch with tracking</td>
+                  <td>$199.99</td>
+                  <td>23</td>
+                  <td>SUP-002</td>
+                  <td><span class="badge badge-success">In Stock</span></td>
+                  <td>
+                    <a href="edit-product.html" class="btn btn-primary btn-sm">Edit</a>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>PROD-0003</td>
+                  <td>USB-C Hub Adapter</td>
+                  <td>Multi-port USB-C hub</td>
+                  <td>$34.99</td>
+                  <td>8</td>
+                  <td>SUP-003</td>
+                  <td><span class="badge badge-warning">Low Stock</span></td>
+                  <td>
+                    <a href="edit-product.html" class="btn btn-primary btn-sm">Edit</a>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>PROD-0004</td>
+                  <td>Studio Monitor Earbuds</td>
+                  <td>Professional-grade earbuds</td>
+                  <td>$149.99</td>
+                  <td>0</td>
+                  <td>SUP-001</td>
+                  <td><span class="badge badge-danger">Out of Stock</span></td>
+                  <td>
+                    <a href="edit-product.html" class="btn btn-primary btn-sm">Edit</a>
+                    <button class="btn btn-danger btn-sm">Delete</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pagination">
+            <span class="active">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">Next</a>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

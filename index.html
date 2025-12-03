@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Online Retail Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">🏪 Retail Store</div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-section-title">Dashboard</li>
+        <li><a href="index.html" class="active">📊 Dashboard</a></li>
+        
+        <li class="sidebar-section-title">Product Catalog System (PCS)</li>
+        <li><a href="products.html">📦 Products</a></li>
+        <li><a href="add-product.html">➕ Add Product</a></li>
+        <li><a href="suppliers.html">🏭 Suppliers</a></li>
+        
+        <li class="sidebar-section-title">Order Management System (OMS)</li>
+        <li><a href="orders.html">📋 Orders</a></li>
+        <li><a href="order-details.html">📄 Order Details</a></li>
+        
+        <li class="sidebar-section-title">Payment Integration System (PIS)</li>
+        <li><a href="payment.html">💰 Payments</a></li>
+        <li><a href="reconciliation.html">🔄 Reconciliation</a></li>
+        <li><a href="receipt.html">🧾 Receipts</a></li>
+      </ul>
+    </aside>
+
+    <div class="main-container">
+      <!-- Header -->
+      <header>
+        <div class="header-title">Dashboard</div>
+        <div class="header-user">
+          <span>👤 Admin User</span>
+          <span>•</span>
+          <span id="current-date"></span>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Key Statistics -->
+        <div class="grid-container">
+          <div class="stat-card stat-primary">
+            <div class="stat-label">Total Products</div>
+            <div class="stat-value">1,245</div>
+          </div>
+          <div class="stat-card stat-success">
+            <div class="stat-label">Total Orders</div>
+            <div class="stat-value">892</div>
+          </div>
+          <div class="stat-card stat-warning">
+            <div class="stat-label">Pending Orders</div>
+            <div class="stat-value">34</div>
+          </div>
+          <div class="stat-card stat-danger">
+            <div class="stat-label">Low Stock Items</div>
+            <div class="stat-value">12</div>
+          </div>
+        </div>
+
+        <!-- System Overview -->
+        <div class="grid-2col">
+          <!-- Product Catalog System Overview -->
+          <div class="card">
+            <div class="card-header">📦 Product Catalog System (PCS)</div>
+            <div class="card-body">
+              <p style="margin-bottom: 15px; color: #666;">Manage product inventory, pricing, and supplier information.</p>
+              <div style="margin-bottom: 10px; font-size: 13px;">
+                <div style="margin-bottom: 8px;"><strong>• Active Products:</strong> 1,245</div>
+                <div style="margin-bottom: 8px;"><strong>• Suppliers:</strong> 45</div>
+                <div style="margin-bottom: 8px;"><strong>• Low Stock Alerts:</strong> 12</div>
+                <div><strong>• Last Updated:</strong> Today 02:30 PM</div>
+              </div>
+              <div class="flex-row" style="margin-top: 20px;">
+                <a href="products.html" class="btn btn-primary btn-sm">View Products</a>
+                <a href="add-product.html" class="btn btn-success btn-sm">Add New</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Management System Overview -->
+          <div class="card">
+            <div class="card-header">📋 Order Management System (OMS)</div>
+            <div class="card-body">
+              <p style="margin-bottom: 15px; color: #666;">Track orders, manage fulfillment, and monitor inventory availability.</p>
+              <div style="margin-bottom: 10px; font-size: 13px;">
+                <div style="margin-bottom: 8px;"><strong>• Total Orders:</strong> 892</div>
+                <div style="margin-bottom: 8px;"><strong>• Pending:</strong> 34</div>
+                <div style="margin-bottom: 8px;"><strong>• Completed:</strong> 758</div>
+                <div><strong>• Cancelled:</strong> 100</div>
+              </div>
+              <div class="flex-row" style="margin-top: 20px;">
+                <a href="orders.html" class="btn btn-primary btn-sm">View Orders</a>
+                <a href="order-details.html" class="btn btn-info btn-sm">Details</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Payment Integration System Overview -->
+          <div class="card">
+            <div class="card-header">💰 Payment Integration System (PIS)</div>
+            <div class="card-body">
+              <p style="margin-bottom: 15px; color: #666;">Process payments, reconcile records, and manage receipts.</p>
+              <div style="margin-bottom: 10px; font-size: 13px;">
+                <div style="margin-bottom: 8px;"><strong>• Total Payments:</strong> 892</div>
+                <div style="margin-bottom: 8px;"><strong>• Completed:</strong> 850</div>
+                <div style="margin-bottom: 8px;"><strong>• Pending:</strong> 32</div>
+                <div><strong>• Failed:</strong> 10</div>
+              </div>
+              <div class="flex-row" style="margin-top: 20px;">
+                <a href="payment.html" class="btn btn-primary btn-sm">View Payments</a>
+                <a href="reconciliation.html" class="btn btn-warning btn-sm">Reconcile</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database Tables Overview -->
+          <div class="card">
+            <div class="card-header">🗄️ System Entities</div>
+            <div class="card-body">
+              <p style="margin-bottom: 15px; color: #666;">Core database entities used in the system.</p>
+              <ul style="font-size: 13px; list-style: none;">
+                <li style="margin-bottom: 8px;">✓ Supplier - Vendor information</li>
+                <li style="margin-bottom: 8px;">✓ Product - Catalog items</li>
+                <li style="margin-bottom: 8px;">✓ Inventory - Stock tracking</li>
+                <li style="margin-bottom: 8px;">✓ Customer - Client records</li>
+                <li style="margin-bottom: 8px;">✓ Employee - Staff management</li>
+                <li style="margin-bottom: 8px;">✓ Order - Purchase orders</li>
+                <li style="margin-bottom: 8px;">✓ Order_Details - Line items</li>
+                <li>✓ Payment - Transaction records</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="card" style="margin-top: 20px;">
+          <div class="card-header">📈 Recent Activity</div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Activity Type</th>
+                  <th>Description</th>
+                  <th>Status</th>
+                  <th>Timestamp</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Order Created</td>
+                  <td>Order #ORD-2025-001234 placed by Customer ID: CUST-001</td>
+                  <td><span class="badge badge-success">Completed</span></td>
+                  <td>Nov 21, 2025 - 10:30 AM</td>
+                </tr>
+                <tr>
+                  <td>Payment Received</td>
+                  <td>Payment for Order #ORD-2025-001234 processed</td>
+                  <td><span class="badge badge-success">Completed</span></td>
+                  <td>Nov 21, 2025 - 10:35 AM</td>
+                </tr>
+                <tr>
+                  <td>Stock Updated</td>
+                  <td>Product ID: PROD-0542 stock decreased to 45 units</td>
+                  <td><span class="badge badge-info">Updated</span></td>
+                  <td>Nov 21, 2025 - 10:36 AM</td>
+                </tr>
+                <tr>
+                  <td>Low Stock Alert</td>
+                  <td>Product ID: PROD-0189 stock below threshold (5 units)</td>
+                  <td><span class="badge badge-warning">Alert</span></td>
+                  <td>Nov 21, 2025 - 09:45 AM</td>
+                </tr>
+                <tr>
+                  <td>Supplier Order</td>
+                  <td>Supplier ID: SUP-012 restocking order created</td>
+                  <td><span class="badge badge-primary">Pending</span></td>
+                  <td>Nov 21, 2025 - 08:20 AM</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- System Status -->
+        <div class="grid-2col" style="margin-top: 20px;">
+          <div class="card">
+            <div class="card-header">✅ System Status</div>
+            <div class="card-body">
+              <div class="flex-row" style="margin-bottom: 15px; justify-content: space-between;">
+                <span>Database Connection</span>
+                <span class="status-indicator"><span class="status-dot completed"></span> Online</span>
+              </div>
+              <div class="flex-row" style="margin-bottom: 15px; justify-content: space-between;">
+                <span>Payment Gateway</span>
+                <span class="status-indicator"><span class="status-dot completed"></span> Active</span>
+              </div>
+              <div class="flex-row" style="margin-bottom: 15px; justify-content: space-between;">
+                <span>Email Service</span>
+                <span class="status-indicator"><span class="status-dot completed"></span> Running</span>
+              </div>
+              <div class="flex-row" style="justify-content: space-between;">
+                <span>Backup Status</span>
+                <span class="status-indicator"><span class="status-dot completed"></span> Last: 2h ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">📞 Quick Links</div>
+            <div class="card-body">
+              <a href="products.html" class="btn btn-primary btn-block" style="margin-bottom: 10px;">Manage Products</a>
+              <a href="orders.html" class="btn btn-primary btn-block" style="margin-bottom: 10px;">View Orders</a>
+              <a href="suppliers.html" class="btn btn-primary btn-block" style="margin-bottom: 10px;">Supplier List</a>
+              <a href="payment.html" class="btn btn-primary btn-block">Payment Records</a>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('current-date').textContent = new Date().toLocaleDateString('en-US', { 
+      year: 'numeric', 
+      month: 'long', 
+      day: 'numeric' 
+    });
+  </script>
+</body>
+</html>
